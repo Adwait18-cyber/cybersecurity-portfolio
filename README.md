@@ -33,7 +33,7 @@ Then open `http://localhost:8000`. The site is static and does not collect visit
 
 ### Publish with GitHub Pages
 
-The repository includes a GitHub Actions deployment workflow. To publish it, enable GitHub Pages for this repository and select **GitHub Actions** as the build and deployment source in the repository's **Settings → Pages**. The workflow then deploys the contents of `site/` on pushes to `main`. Until the first successful deployment, the website is source code only and should not be treated as a live website.
+The repository includes a GitHub Actions deployment workflow. To publish it, enable GitHub Pages for this repository and select **GitHub Actions** as the build and deployment source in the repository's **Settings → Pages**. Then open the **Actions** tab, select **Deploy portfolio website**, and choose **Run workflow**. The workflow is manual for the first deployment; after Pages is enabled and the first deployment succeeds, it can be changed to deploy automatically on site updates. Until a successful deployment, the website is source code only and should not be treated as a live website.
 
 ## Quick start
 
