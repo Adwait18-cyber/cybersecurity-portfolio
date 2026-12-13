@@ -1,6 +1,7 @@
 # Cybersecurity Portfolio
 
 [![Python tests](https://github.com/Adwait18-cyber/cybersecurity-portfolio/actions/workflows/tests.yml/badge.svg)](https://github.com/Adwait18-cyber/cybersecurity-portfolio/actions/workflows/tests.yml)
+[![Deploy portfolio website](https://github.com/Adwait18-cyber/cybersecurity-portfolio/actions/workflows/deploy-pages.yml/badge.svg)](https://github.com/Adwait18-cyber/cybersecurity-portfolio/actions/workflows/deploy-pages.yml)
 
 A beginner-friendly, defensive cybersecurity learning portfolio containing small Python projects, synthetic sample data, automated tests, and study documentation.
 
@@ -14,6 +15,25 @@ A beginner-friendly, defensive cybersecurity learning portfolio containing small
 4. **Web security notes** — explanations of common web risks and defensive mitigations.
 5. **Evidence tracker** — a template for recording labs, write-ups, and project progress honestly.
 6. **File Integrity Monitor** — creates a local SHA-256 baseline and reports added, modified, and deleted files.
+
+## Portfolio website
+
+The responsive static website is in [`site/`](site/). It introduces the projects, learning focus, and responsible-use boundaries.
+
+- [View website source](site/index.html)
+- [Website deployment workflow](.github/workflows/deploy-pages.yml)
+
+To preview locally from the repository root:
+
+```bash
+python -m http.server 8000 --directory site
+```
+
+Then open `http://localhost:8000`. The site is static and does not collect visitor data.
+
+### Publish with GitHub Pages
+
+The repository includes a GitHub Actions deployment workflow. To publish it, enable GitHub Pages for this repository and select **GitHub Actions** as the build and deployment source in the repository's **Settings → Pages**. The workflow then deploys the contents of `site/` on pushes to `main`. Until the first successful deployment, the website is source code only and should not be treated as a live website.
 
 ## Quick start
 
@@ -38,18 +58,6 @@ pip install -r requirements-dashboard.txt
 streamlit run dashboard.py
 ```
 
-## Portfolio website
-
-A responsive, accessible static portfolio website is included in `site/`.
-
-Preview it locally from the repository root:
-
-```bash
-python -m http.server 8000 --directory site
-```
-
-Then open `http://localhost:8000` in your browser. The site links to the source code and documentation for each featured project. It is a static site and does not collect visitor data.
-
 ## Repository structure
 
 ```text
@@ -58,7 +66,7 @@ data/      Synthetic sample authentication logs
 tests/     Automated tests
 docs/      Roadmap, fundamentals, methodology, and evidence tracker
 site/      Responsive static portfolio website
-.github/   Automated test workflow
+.github/   Automated test and Pages deployment workflows
 dashboard.py  Optional Streamlit dashboard
 ```
 
