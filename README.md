@@ -57,6 +57,7 @@ src/       Python project code, including the file-integrity monitor
 data/      Synthetic sample authentication logs
 tests/     Automated tests
 docs/      Roadmap, fundamentals, methodology, and evidence tracker
+site/      Responsive static portfolio website
 .github/   Automated test workflow
 dashboard.py  Optional Streamlit dashboard
 ```
