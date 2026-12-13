@@ -13,6 +13,7 @@ A beginner-friendly, defensive cybersecurity learning portfolio containing small
 3. **Network fundamentals** — notes on IP addresses, DNS, ports, and defensive monitoring.
 4. **Web security notes** — explanations of common web risks and defensive mitigations.
 5. **Evidence tracker** — a template for recording labs, write-ups, and project progress honestly.
+6. **File Integrity Monitor** — creates a local SHA-256 baseline and reports added, modified, and deleted files.
 
 ## Quick start
 
@@ -25,6 +26,8 @@ python -m venv .venv
 pip install -r requirements.txt
 python -m src.cybersentinel --input data/sample_auth.log --threshold 3
 python -m src.password_checkup
+python -m src.file_integrity_monitor init ./example_directory
+python -m src.file_integrity_monitor check ./example_directory
 pytest
 ```
 
@@ -38,7 +41,7 @@ streamlit run dashboard.py
 ## Repository structure
 
 ```text
-src/       Python project code
+src/       Python project code, including the file-integrity monitor
 data/      Synthetic sample authentication logs
 tests/     Automated tests
 docs/      Roadmap, fundamentals, methodology, and evidence tracker
@@ -62,7 +65,7 @@ dashboard.py  Optional Streamlit dashboard
 
 - Follow the setup instructions and run the tests.
 - Read the source and verify the detection logic.
-- Review [methodology and limitations](docs/methodology-and-limitations.md).
+- Review [methodology and limitations](docs/methodology-and-limitations.md) and the [File Integrity Monitor guide](docs/file-integrity-monitor.md).
 - Use the [project demonstration checklist](docs/project-demonstration-checklist.md).
 - See the [2027 learning and admissions preparation notes](docs/2027-admissions-preparation.md).
 
