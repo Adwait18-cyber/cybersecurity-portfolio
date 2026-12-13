@@ -66,36 +66,41 @@
         <div><p class="eyebrow">SELECTED WORK</p><h2>Projects</h2></div>
         <p class="section-intro">Practical, beginner-level projects focused on clear fundamentals and reproducible results.</p>
       </div>
+      <div class="project-filters" role="group" aria-label="Filter projects">
+        <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">All work <span>05</span></button>
+        <button class="filter-button" type="button" data-filter="cyber" aria-pressed="false">Cybersecurity <span>04</span></button>
+        <button class="filter-button" type="button" data-filter="stem" aria-pressed="false">STEM &amp; coding <span>01</span></button>
+      </div>
       <div class="project-grid">
-        <article class="project-card featured">
+        <article class="project-card featured" data-category="cyber">
           <div class="card-top"><span class="project-number">01</span><span class="tag">CYBERSECURITY</span></div>
           <h3>CyberSentinel</h3>
           <p>Analyses synthetic authentication logs and highlights repeated failed-login patterns for defensive learning.</p>
           <div class="chips"><span>Python</span><span>Log analysis</span><span>Testing</span></div>
           <a class="text-link" href="https://github.com/Adwait18-cyber/cybersecurity-portfolio/blob/main/src/cybersentinel.py">Explore source ↗</a>
         </article>
-        <article class="project-card">
+        <article class="project-card" data-category="cyber">
           <div class="card-top"><span class="project-number">02</span><span class="tag">FILE SECURITY</span></div>
           <h3>File Integrity Monitor</h3>
           <p>Uses SHA-256 file hashes to compare a local baseline and report added, modified, or deleted files.</p>
           <div class="chips"><span>Python</span><span>SHA-256</span><span>CLI</span></div>
           <a class="text-link" href="https://github.com/Adwait18-cyber/cybersecurity-portfolio/blob/main/src/file_integrity_monitor.py">Explore source ↗</a>
         </article>
-        <article class="project-card">
+        <article class="project-card" data-category="cyber">
           <div class="card-top"><span class="project-number">03</span><span class="tag">SECURITY BASICS</span></div>
           <h3>Password Checkup</h3>
           <p>Provides local password-quality feedback. Password input is not sent to a remote service by this tool.</p>
           <div class="chips"><span>Python</span><span>Input handling</span></div>
           <a class="text-link" href="https://github.com/Adwait18-cyber/cybersecurity-portfolio/blob/main/src/password_checkup.py">Explore source ↗</a>
         </article>
-        <article class="project-card">
+        <article class="project-card" data-category="stem">
           <div class="card-top"><span class="project-number">04</span><span class="tag">STEM / PYTHON</span></div>
           <h3>Student STEM Lab</h3>
           <p>Small learning tools for quadratic equations, projectile motion, and speed-unit conversion.</p>
           <div class="chips"><span>Python</span><span>Mathematics</span><span>Physics</span></div>
           <a class="text-link" href="https://github.com/Adwait18-cyber/adwaitmankeshwar48">Explore repository ↗</a>
         </article>
-        <article class="project-card">
+        <article class="project-card" data-category="cyber">
           <div class="card-top"><span class="project-number">05</span><span class="tag">WEB SECURITY</span></div>
           <h3>Flask Authentication Lab</h3>
           <p>A local educational authentication application and learning record. See the repository for implementation details and limitations.</p>
