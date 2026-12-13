@@ -1,25 +1,38 @@
-# Cybersecurity & Computer Science Learner
+# Hi, I'm Adwait 👋
 
-I am a Class 12 student preparing for the 2027 admission cycle, with an interest in cybersecurity, secure software development, and computer science fundamentals.
+**Class XII student | Python learner | Interested in Computer Science & Cybersecurity**
 
-## Current learning focus
-- Python programming and software testing
-- Computer networks, Linux, and operating-system fundamentals
-- Defensive security and secure web application development
-- Documenting projects with reproducible steps and honest limitations
+I am building my foundations in programming, mathematics, physics, and cybersecurity through small projects, practice, and clear documentation. I am learning step by step and sharing work that I can explain and reproduce.
+
+## What I'm learning
+- Python programming, problem solving, and automated testing
+- Mathematics and physics through small coding experiments
+- Computer networks, Linux, operating systems, and web-security fundamentals
+- Secure software development and responsible cybersecurity
+- Writing clear documentation and explaining technical decisions
 
 ## Featured projects
-- [Cybersecurity Portfolio](https://github.com/Adwait18-cyber/cybersecurity-portfolio) — defensive log analysis, Python tests, sample data, and security learning notes.
-- [Cybersecurity Learning & Flask Authentication](https://github.com/Adwait18-cyber/tryhackme) — introductory learning record and a local educational authentication project.
 
-## How I work
-- I practise only in local labs, on systems I own, or with explicit permission.
-- I do not publish passwords, tokens, private logs, or personal data.
-- I document what I have personally run, tested, understood, and improved.
-- I aim to explain my design choices and project limitations clearly.
+| Project | What it demonstrates |
+|---|---|
+| [Student STEM Lab](https://github.com/Adwait18-cyber/adwaitmankeshwar48) | Python tools for quadratic equations, projectile motion, unit conversion, and automated tests |
+| [Cybersecurity Portfolio](https://github.com/Adwait18-cyber/cybersecurity-portfolio) | Defensive authentication-log analysis, synthetic data, tests, and cybersecurity study notes |
+| [TryHackMe Learning & Flask Authentication](https://github.com/Adwait18-cyber/tryhackme) | Introductory learning record and a local educational Flask authentication project |
 
-## 2027 admission preparation
-I am preparing for the 2027 admission cycle. I will follow the official programme notice for eligibility, syllabus, selection stages, and deadlines. These repositories are personal learning projects, not IIT-endorsed work or proof of admission eligibility.
+## How I approach learning
+- I try to understand the concept before presenting a project as complete.
+- I test code and document the actual results.
+- I use only local labs, my own systems, or environments where I have permission.
+- I never publish passwords, API keys, private logs, or personal information.
+- I keep project limitations visible and welcome constructive feedback.
 
-## Contact
-For project-related discussion, use GitHub issues or discussions where available.
+## Current goal
+
+Build strong foundations in computer science and cybersecurity while keeping my Class XII studies a priority. I will follow official admission notices for any programme's eligibility and selection requirements. My projects are independent learning work—not IIT-endorsed projects, certificates, or proof of admission eligibility.
+
+## Connect
+
+For technical questions or suggestions, please open an issue in the relevant repository.
+
+---
+*This profile describes my current learning journey. Projects and skills will be updated as I build, test, and understand more.*
