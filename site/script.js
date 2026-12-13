@@ -36,3 +36,21 @@ if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-mot
     revealObserver.observe(item);
   });
 }
+
+
+// Accessible project-category filters for the portfolio explorer.
+const filterButtons = [...document.querySelectorAll(".filter-button[data-filter]")];
+const projectCards = [...document.querySelectorAll(".project-card[data-category]")];
+filterButtons.forEach((button) => {
+  button.addEventListener("click", () => {
+    const selected = button.dataset.filter;
+    filterButtons.forEach((item) => {
+      const active = item === button;
+      item.classList.toggle("is-active", active);
+      item.setAttribute("aria-pressed", String(active));
+    });
+    projectCards.forEach((card) => {
+      card.hidden = selected !== "all" && card.dataset.category !== selected;
+    });
+  });
+});
