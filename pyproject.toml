@@ -1,0 +1,9 @@
+[project]
+name = "cybersecurity-portfolio"
+version = "0.1.0"
+description = "Beginner-friendly defensive cybersecurity learning projects"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
