@@ -38,6 +38,18 @@ pip install -r requirements-dashboard.txt
 streamlit run dashboard.py
 ```
 
+## Portfolio website
+
+A responsive, accessible static portfolio website is included in `site/`.
+
+Preview it locally from the repository root:
+
+```bash
+python -m http.server 8000 --directory site
+```
+
+Then open `http://localhost:8000` in your browser. The site links to the source code and documentation for each featured project. It is a static site and does not collect visitor data.
+
 ## Repository structure
 
 ```text
