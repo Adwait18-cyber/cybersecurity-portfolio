@@ -1,0 +1,7 @@
+2026-01-01T09:00:00Z user=alex ip=192.0.2.10 status=FAIL
+2026-01-01T09:01:00Z user=alex ip=192.0.2.10 status=FAIL
+2026-01-01T09:02:00Z user=alex ip=192.0.2.10 status=FAIL
+2026-01-01T09:03:00Z user=alex ip=192.0.2.10 status=SUCCESS
+2026-01-01T09:04:00Z user=sam ip=198.51.100.7 status=SUCCESS
+not-a-valid-log-line
+2026-01-01T09:06:00Z user=sam ip=198.51.100.7 status=FAIL
