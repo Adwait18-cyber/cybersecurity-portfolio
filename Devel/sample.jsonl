@@ -1,0 +1,3 @@
+{"event":"login","user":{"email":"demo@example.org","id":42},"status":200}
+{"event":"request","headers":{"X-API-Key":"demo-only"},"message":"Bearer sample.token here"}
+{"event":"support","message":"Contact test@example.org","ticket":17}

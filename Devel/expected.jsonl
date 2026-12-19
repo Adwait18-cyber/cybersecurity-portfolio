@@ -1,0 +1,3 @@
+{"event": "login", "user": {"email": "[REDACTED]", "id": 42}, "status": 200}
+{"event": "request", "headers": {"X-API-Key": "[REDACTED]"}, "message": "[REDACTED] here"}
+{"event": "support", "message": "Contact [REDACTED]", "ticket": 17}

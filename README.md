@@ -15,6 +15,7 @@ A beginner-friendly, defensive cybersecurity learning portfolio containing small
 4. **Web security notes** — explanations of common web risks and defensive mitigations.
 5. **Evidence tracker** — a template for recording labs, write-ups, and project progress honestly.
 6. **File Integrity Monitor** — creates a local SHA-256 baseline and reports added, modified, and deleted files.
+7. **[Devel](Devel/)** — masks sensitive fields in JSON and JSON Lines logs before sharing bug reports.
 
 ## Portfolio website
 
